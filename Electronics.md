@@ -1,2 +1,3 @@
 [TMC2209 data sheet](https://global.bttwiki.com/TMC2209.html)
-<img width="1395" height="1668" alt="components_cnchess" src="https://github.com/user-attachments/assets/fa9062c7-48f9-47ce-9446-78c825412d36" />
+
+<img width="1395" height="880" alt="components_cnchess" src="https://github.com/user-attachments/assets/54812563-db5d-496a-a656-1b11ed5ca0b2" />
