@@ -1,7 +1,13 @@
+Composantes électroniques
 [TMC2209 data sheet](https://global.bttwiki.com/TMC2209.html)
 
 [ESP32-C3 Seeed Studio data sheet](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/)
 
+[Fan data seeeesh](https://www.sunon.com/eu/MANAGE/Docs/WEBCONT/Files/1236/Sunon%20DC%20Brushless%20Fan%20&%20Blower_(240-E).pdf)
+
+[Limit switch data sheet](https://omronfs.omron.com/en_US/ecb/products/pdf/en-ss_p.pdf)
+
+Moteur Serco
 [DYNAMIX servo data sheet](https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#drawings)
 
 <img width="1395" height="600" alt="components_cnchess" src="https://github.com/user-attachments/assets/d339d60d-2089-4f96-8e2a-941746f5da4c" />
