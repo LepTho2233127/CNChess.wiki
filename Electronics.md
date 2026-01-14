@@ -2,4 +2,4 @@
 
 [ESP32-C3 Seeed Studio data sheet](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/)
 
-<img width="1395" height="880" alt="components_cnchess" src="https://github.com/user-attachments/assets/d339d60d-2089-4f96-8e2a-941746f5da4c" />
+<img width="1395" height="600" alt="components_cnchess" src="https://github.com/user-attachments/assets/d339d60d-2089-4f96-8e2a-941746f5da4c" />
