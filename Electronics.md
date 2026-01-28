@@ -17,4 +17,8 @@ Composantes électroniques
 Moteur Serco
 [DYNAMIX servo data sheet](https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#drawings)
 
+<img width="697" height="485" alt="image" src="https://github.com/user-attachments/assets/2a92aaa9-305c-431b-a23f-aa5e36300736" />
+
 <img width="1395" height="600" alt="components_cnchess" src="https://github.com/user-attachments/assets/d339d60d-2089-4f96-8e2a-941746f5da4c" />
+<img width="697" height="485" alt="image" src="https://github.com/user-attachments/assets/2a92aaa9-305c-431b-a23f-aa5e36300736" />
+
