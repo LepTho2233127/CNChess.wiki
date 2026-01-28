@@ -12,7 +12,7 @@ Composantes électroniques
 
 [Rocker switch dimensions](https://app.adam-tech.com/products/download/data_sheet/203478/sw-r3-1a-a-xx-0-data-sheet.pdf)
 
-[Condensateur](https://search.kemet.com/download/specsheet/ESK108M6R3AG3AA)
+[Condensateur]()
 
 Moteur Serco
 [DYNAMIX servo data sheet](https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#drawings)
