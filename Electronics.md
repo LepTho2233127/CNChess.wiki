@@ -14,7 +14,7 @@
 
 [Condensateur]()
 
-Moteur Serco
+Moteur Servo
 [DYNAMIX servo data sheet](https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#drawings)
 
 <img width="697" height="485" alt="image" src="https://github.com/user-attachments/assets/2a92aaa9-305c-431b-a23f-aa5e36300736" />
