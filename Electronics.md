@@ -4,7 +4,7 @@
 
 [ESP32-C3 Seeed Studio data sheet](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/)
 
-[Fan data seeeesh](https://www.sunon.com/eu/MANAGE/Docs/WEBCONT/Files/1236/Sunon%20DC%20Brushless%20Fan%20&%20Blower_(240-E).pdf)
+[Fan data sheet](https://www.sunon.com/eu/MANAGE/Docs/WEBCONT/Files/1236/Sunon%20DC%20Brushless%20Fan%20&%20Blower_(240-E).pdf)
 
 [Limit switch data sheet](https://omronfs.omron.com/en_US/ecb/products/pdf/en-ss_p.pdf)
 
