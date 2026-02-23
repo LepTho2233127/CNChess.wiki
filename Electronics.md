@@ -1,4 +1,4 @@
-Composantes électroniques
+![alt](url)Composantes électroniques
 
 [TMC2209 data sheet](https://global.bttwiki.com/TMC2209.html)
 
@@ -18,7 +18,5 @@ Moteur Serco
 [DYNAMIX servo data sheet](https://emanual.robotis.com/docs/en/dxl/x/xm430-w350/#drawings)
 
 <img width="697" height="485" alt="image" src="https://github.com/user-attachments/assets/2a92aaa9-305c-431b-a23f-aa5e36300736" />
-
-<img width="1395" height="600" alt="components_cnchess" src="https://github.com/user-attachments/assets/d339d60d-2089-4f96-8e2a-941746f5da4c" />
+<img width="1395" height="600" alt="components_cnchess" src="https://github.com/user-attachments/assets/c52e9df7-bbc6-4489-953a-da7c9a84909d" />
 <img width="697" height="485" alt="image" src="https://github.com/user-attachments/assets/2a92aaa9-305c-431b-a23f-aa5e36300736" />
-
