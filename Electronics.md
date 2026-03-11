@@ -1,8 +1,10 @@
 <img width="1395" height="600" alt="components_cnchess" src="https://github.com/user-attachments/assets/c52e9df7-bbc6-4489-953a-da7c9a84909d" />
 
+The brain of our project is an ESP-32 C3 from Seeed studio. 
+[ESP32-C3 Seeed Studio data sheet](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/)
+
 [TMC2209 data sheet](https://global.bttwiki.com/TMC2209.html)
 
-[ESP32-C3 Seeed Studio data sheet](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/)
 
 [Fan data sheet](https://www.sunon.com/eu/MANAGE/Docs/WEBCONT/Files/1236/Sunon%20DC%20Brushless%20Fan%20&%20Blower_(240-E).pdf)
 
