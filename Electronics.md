@@ -1,4 +1,19 @@
-<img width="1395" height="600" alt="components_cnchess" src="https://github.com/user-attachments/assets/c52e9df7-bbc6-4489-953a-da7c9a84909d" />
+# Introduction
+The goal of this section is to present the electronics needed to recreate the project. 
+
+The final product is a PCB that allows us to connect the motors, limit switches, LED, fan and switch needed to operate the chessboard.
+
+# Global view of the system
+
+<img width="750" height="450" alt="components_cnchess" src="https://github.com/user-attachments/assets/c52e9df7-bbc6-4489-953a-da7c9a84909d" />
+
+The image above shows the global system that will be needed bring this project to life.
+
+To control the movements in X and Y, NEMA 17 motors are used. Each of them uses a TMC2209 drive that feeds 12v to the motors.
+To control the magnet arm, a small 5v servo is used. Since we have 12v available for the motors, we used a 12v to 5v buck converter.
+2 simple limit switches are used to allow homing of the X and Y axes
+
+
 
 The brain of our project is an ESP-32 C3 from Seeed studio. 
 [ESP32-C3 Seeed Studio data sheet](https://wiki.seeedstudio.com/XIAO_ESP32C3_Getting_Started/)
