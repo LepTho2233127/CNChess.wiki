@@ -1,8 +1,8 @@
 # Introduction
 The goal of this section is to present the electronics needed to recreate the project. 
-The final product is a PCB that allows us to connect the motors, limit switches, LED, fan and switch needed to operate the chessboard.
+The final product is a PCB that connects the microcontroller, motors, limit switches, LED, fan and switch needed to operate the chessboard.
 
-# Global view of the system
+# System Overview
 
 <img width="750" height="450" alt="components_cnchess" src="https://github.com/user-attachments/assets/c52e9df7-bbc6-4489-953a-da7c9a84909d" />
 
@@ -21,7 +21,7 @@ A small DC fan cools down the drives while the power is on.
 4 LED shows the status of the limit switches and the power.
 
 
-# Choice of components
+# Component selection
 
 ## Microcontroller
 We chose to use an ESP-32 C3 as our microcontroller. We wanted something small but we could have used a normal ESP32 or even an Arduino since we do not need wifi or bluetooth. It was more about the size of the module.
@@ -44,6 +44,10 @@ Because we use a 12v power supply and those motors are 5v, we needed to have a b
 
 ## Limit switches
 
+2 limit switches are used to home the X and Y axis. There is no need for fancy switches. There is only 3.3v from the esp32 passing through them, no need for high power resistance.
+
+[Limit switches - Digikey](https://www.digikey.ca/en/products/detail/omron-electronics-inc-emc-div/SS-3GLPT/664728)
+
 ## Components for the PCB
 
 Since we wanted to make a PCB, we also needed to plan PCB components
@@ -58,6 +62,19 @@ Since we wanted to make a PCB, we also needed to plan PCB components
 
 ### Connectors
 
+# Schematic Design (KiCad)
+
+# PCB Layout (KiCad)
+
+# Power management
+
+# Challenges and solutions
+
+# Manufacturing and assembly
+
+# Future improvements
+
+# ESP 32 pin mapping
 
 
 
