@@ -9,42 +9,41 @@ The final product is a PCB that connects the microcontroller, the motors, the li
 The image above shows the global system that was designed to bring this project to life.
 
 The brain of the system is an ESP-32 C3. It will receive commands from the serial port. 
-To control the movements in X and Y, NEMA 17 motors are used. Each of them uses a TMC2209 drive that feeds 12v to the motors.
-2 simple limit switches are used to allow homing of the X and Y axes.
-
-To control the magnet arm, a small 5v servo is used. Since we have 12v available for the motors, we used a 12v to 5v buck converter.
-
+To control the movements in X and Y, NEMA 17 motors are used. Each of them uses a TMC2209 drive that feeds 12V to the motors.
+Two simple limit switches are used to allow homing of the X and Y axes.
+To control the magnet arm, a small 5V servomotor is used. Since we have 12V available for the motors, we used a 12V to 5V buck converter. 
 A small DC fan cools down the drives while the power is on.
-
-4 LED shows the status of the limit switches and the power.
+4 LEDs shows the status of the limit switches and the power.
 
 
 # Component selection
 
 ## Microcontroller
-We chose to use an ESP-32 C3 as our microcontroller. We wanted something small but we could have used a normal ESP32 or even an Arduino since we do not need wifi or bluetooth. It was more about the size of the module.
+We chose to use an ESP-32 C3 as our microcontroller. We wanted something compact for a cleaner finish, but we could have used a normal ESP32 or even an Arduino since we do not need Wi-fi nor Bluetooth. It was more about the size of the module.
 
 
 ## Motors
-NEMA 17 stepper motors were used for the X and Y axis. We already had extra stepper motors from an old 3D printer and they are excellent for precis and silent motion. To control them we bought some TMC2209 drivers. They allow good precision and low noise for a reasonable price.
+NEMA 17 stepper motors were used to move along the X and Y axes. We already had extra stepper motors from an old 3D printer and they are excellent for precise and silent motion. To control them we bought some TMC2209 drivers. They allow good precision and low noise for a reasonable price.
 
 [Stepper motors - Stepper online](https://www.omc-stepperonline.com/nema-17-bipolar-1-8deg-26ncm-36-8oz-in-0-4a-12v-42x42x34mm-4-wires-17hs13-0404s1)
 
 [Drivers TMC2209 - BIQU](https://biqu.equipment/products/bigtreetech-tmc2209-stepper-motor-driver-for-3d-printer-board-vs-tmc2208?variant=20498074697826)
 
-For the Z axis, we used a servo motor MG90. Once again, we already had some at our disposal.
+To move along the Z axis, we used a servo motor MG90. Once again, we already had some at our disposal.
 
 [Servo motors - Amazon](https://www.amazon.ca/Miuzei-Geared-Helicopter-Arduino-Project/dp/B0BWJ4RKGV/ref=sr_1_7?dib=eyJ2IjoiMSJ9.EdycfDxnDtcyy4IWKKo05CT4vxdxksMXHI4KVwvilexfKj7rRXvvSr2j2ZUa5_HTXh7JMfSkpXVQUmxKqoEsAiCvPCBSmB5NaLoZkeG9HozOsjn5D4gCb7bY-3pfI160GivZa8Zc9k7gAM2stZ86OgSCW4UOYJEn0pLv02-HkvJ8XLczoXKjPIYVWYCVvSfusWkCO_XHOXvWy4FvGRzZKh_NKk20w_3K__0mThyu4tqy1Wc9-cVAoGo9-PIa3kU0rKbKPWIMhyOsX6SDqiyMLUIj_XakRb4qxVA2qYdc4hk.yiqR85qHhx4v9gjMB1cK_4tSOoIMgRg7nCRlY_-7H7k&dib_tag=se&keywords=mg90s%2Bservo&qid=1774463477&sr=8-7&th=1)
 
-Because we use a 12v power supply and those motors are 5v, we needed to have a buck converter. We used a Dork converter
+Because we use a 12V power supply and those motors work on 5V, we needed a buck converter to limit heat loss and to have enough current to drive the servo. We used a Drok converter
 
 [DROK buck converter - Amazon](https://www.amazon.ca/dp/B08Q3PMJTT?ref=ppx_yo2ov_dt_b_fed_asin_title)
 
 ## Limit switches
 
-2 limit switches are used to home the X and Y axis. There is no need for fancy switches. There is only 3.3v from the esp32 passing through them, no need for high power resistance.
+Two limit switches are used to home the X and Y axis. There is no need for fancy switches. There is only 3.3V coming from the ESP32 passing through them, no need for high power resistance.
 
 [Limit switches - Digikey](https://www.digikey.ca/en/products/detail/omron-electronics-inc-emc-div/SS-3GLPT/664728)
+
+A debounce circuit was also designed so that no slight movement of the switch be detected as a press by the MCU.
 
 ## Components for the PCB
 
@@ -65,12 +64,33 @@ Since we wanted to make a PCB, we also needed to plan PCB components
 # PCB Layout (KiCad)
 
 # Power management
+12V:
+
+* 
+
+5V:
+
+*
+
+3V3:
+
+*
 
 # Challenges and solutions
+wrong capacitor
+footprint resistors
+short circuited a fan
+added button tore a track
 
 # Manufacturing and assembly
+made sure the pcb would work
+JLCPCB production time
+Had to respect deadlines
+Digikey for components
 
 # Future improvements
+Add button connectors and debounce circuit for future add-ons
+Use a bigger MCU for future add-ons
 
 # ESP 32 pin mapping
 
