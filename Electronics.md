@@ -1,15 +1,13 @@
 # Introduction
 The goal of this section is to present the electronics needed to recreate the project. 
-The final product is a PCB that connects the microcontroller, motors, limit switches, LED, fan and switch needed to operate the chessboard.
+The final product is a PCB that connects the microcontroller, the motors, the limit switches, the LEDs, the fan and the push button needed to operate the chessboard.
 
 # System Overview
 
 <img width="750" height="450" alt="components_cnchess" src="https://github.com/user-attachments/assets/c52e9df7-bbc6-4489-953a-da7c9a84909d" />
 
-The image above shows the global system that will be needed bring this project to life.
-
-The brain of the system is the ESP-32 C3. It will receive commands from the serial port. 
-
+The image above shows the global system that was designed to bring this project to life.
+The brain of the system is an ESP-32 C3. It will receive commands from the serial port. 
 To control the movements in X and Y, NEMA 17 motors are used. Each of them uses a TMC2209 drive that feeds 12v to the motors.
 
 2 simple limit switches are used to allow homing of the X and Y axes.
