@@ -148,13 +148,12 @@ Had to respect deadlines
 Digikey for components
 
 # Future improvements
-Add button connectors and debounce circuit for future add-ons
-Use a bigger MCU for future add-ons
+
+One of the things we would improve if we had more time on this project would be the PCB itself. In the second version of the PCB, we would add a couple of connectors for more buttons and switches in case we need to implement more in the future. We would also change the microcontroller so that more GPIO pins are available, again for the sake of future-proofness.
+
+If this part of the project was to be started over, we would first sit down and build a list of specifications to avoid problems like soldering a push button directly on the MCU due to a lack of connector and space on the PCB.
 
 # ESP 32 pin mapping
-
-
-
 
 
 
