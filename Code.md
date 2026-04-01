@@ -1,1 +1,2 @@
-Documentation of the code used for the project
+# Documentation of the code used for the project
+## Camera
