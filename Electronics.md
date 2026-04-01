@@ -116,14 +116,20 @@ Since we want to be able to connect and disconnect the motors, LEDs and limit sw
 * Push button
 
 # Challenges and solutions
-Since this was our first attempt at making a PCB, we knew there would some problems along the way.
+Since this was our first attempt at making a PCB, we knew there would be some problems along the way.
 
-The first problem came when we ordered the components. We needed to buy the 1000uf capacitor rated for at least 12v. Unfortunately, we ordered some rated 6v... When we tested them on the breadboard, we plugged the power and they smoked and broke...
+## Wrong capacitors
+The first problem came when ordering the components. We needed to buy the 1000uf capacitors rated for at least 12v. Unfortunately, we ordered some capacitor rated 6v... When we tested them on the breadboard, we plugged the 12v and they smoked then broke...
+We had to order a second time and we made sure they were the right ones.
 
-wrong capacitor
-footprint resistors
-short circuited a fan
-added button tore a track
+## Wrong resistors footprint
+While assembling the PCB, we realized that we did not use the right footprint for the resistors. The holes were too close and we had to place the resistance vertically.
+
+## Short circuited a fan
+When we were testing the PCB, we started by testing each parts individually to make sure we would not short anything
+
+## added button tore a track
+
 
 # Manufacturing and assembly
 made sure the pcb would work
