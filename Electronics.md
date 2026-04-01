@@ -1,6 +1,7 @@
 # Introduction
 The goal of this section is to present the electronics needed to recreate the project. 
 The final product is a PCB that connects the microcontroller, the motors, the limit switches, the LEDs, the fan and the push button needed to operate the chessboard.
+We wanted to design a PCB because we did not want to deal with the mess and unreliabilty that comes with breadboard circuits. It would allow the electronics to be compact and clean. It was also a great opportunity for us as engineering students to learn about PCB design and finally create one ourselves.
 
 # System Overview
 
