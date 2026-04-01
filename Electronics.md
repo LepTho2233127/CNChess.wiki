@@ -64,10 +64,10 @@ To control the power in the circuit, we used a standard power switch NO.
 
 ### Condensator
 
-We used 2 1000uf 16v capacitors for the motors.
-We used 2 0.1uf capacitor for the debounce.
+We used x2 1000uf 16v capacitors for the motors and x2 0.1uf capacitor for the debounce.
 
 [1000uf capacitor - Digikey](https://www.digikey.ca/en/products/detail/rubycon/16YXJ1000MT810X16/3134825)
+
 [0.1uf capacitor - Digikey](https://www.digikey.ca/en/products/detail/vishay-beyschlag-draloric-bc-components/K104K10X7RF5UH5/2356754)
 
 > [!WARNING]
