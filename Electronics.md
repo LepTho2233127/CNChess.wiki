@@ -101,6 +101,14 @@ Since we want to be able to connect and disconnect the motors, LEDs and limit sw
 
 # PCB Layout (KiCad)
 
+Front layer:
+
+<img width="555" height="334" alt="Screenshot 2026-04-01 140541" src="https://github.com/user-attachments/assets/cc2d00e6-f339-4483-a0a5-fb9c790a2308" />
+
+Back layer:
+
+<img width="552" height="333" alt="Screenshot 2026-04-01 140813" src="https://github.com/user-attachments/assets/2d42d755-a726-4880-8c45-468ed84a206e" />
+
 # Power management
 12V:
 * Stepper motor drivers
