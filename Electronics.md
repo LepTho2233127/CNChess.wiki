@@ -71,7 +71,7 @@ We used 2 0.1uf capacitor for the debounce.
 [0.1uf capacitor - Digikey](https://www.digikey.ca/en/products/detail/vishay-beyschlag-draloric-bc-components/K104K10X7RF5UH5/2356754)
 
 > [!WARNING]
-> Check the rated voltage to make sure it wont burn up!
+> Check the rated voltage to make sure they won't burn!
 
 ### Fan
 
