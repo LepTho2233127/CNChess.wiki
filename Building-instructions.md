@@ -17,8 +17,12 @@ All 3D printed parts are FDM printed using a standard 0.4mm nozzle, 0.2mm layer 
 Those parts must be printed so that the layer line is parallel the the section of the compliant feature. See this example bellow with the tool_head part:
 <img width="772" height="641" alt="image" src="https://github.com/user-attachments/assets/5b8c5a28-aff6-45ce-94c9-371b59011e62" />
 
+The internal_mounting_plate for the camera mount is designed with internal M3 nuts that must be inserted mid-print. The user must add a pause to their print in order to add those nuts.
 
 ## Laser cutting
+The wooden sheets making the casing of the chess board are 3/16" thick or 4.6mm with the ones we had. All of the exported DXFs are from the visible face of the boards, it is important to keep in mind when placing the plancks in the laser cutter to always have the good side up and create a prettier casing.
+
+The playing region and the side windows are made of 2mm thick acrylic sheets and the actual playing surface is a vinyl sticker.
 
 # Core_XY assembly
 ## Gantry BOM
@@ -34,7 +38,7 @@ Those parts must be printed so that the layer line is parallel the the section o
 | 8    | 1        | rod_end_bottom_side      |
 | 9    | 1        | bottom_motor_mount       |
 | 10   | 1        | rod_end_top_side         |
-| 11   | 2        | Composite part 1         |
+| 11   | 2        | nema_17                  |
 | 12   | 1        | top_motor_mount          |
 | 13   | 1        | Tool_head_assembly       |
 | 13.1 | 1        | rack                     |
@@ -53,7 +57,9 @@ Those parts must be printed so that the layer line is parallel the the section o
 | 19   | 1        | y_cable_spacer           |
 | 20   | 2        | reverse_belt_clip        |
 | 21   | 2        | belt_clip                |
+| 22   | 2        | GT2_20T_pulley           |
 ## tool_head
+
 ## rod_slides
 ## motor mounts
 ## pull toghether
