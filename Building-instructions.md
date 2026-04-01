@@ -1,5 +1,23 @@
 # Manufacturing notes
 ## 3D printing
+All 3D printed parts are FDM printed using a standard 0.4mm nozzle, 0.2mm layer height, 3 walls and 15% gyroid infill. We suggest using supports only on critical regions for better printing quality. The following parts must be printed in a specific orientation due to their compliant nature:
+* mobile_rod_hold
+* rod_slide
+* rod_slide_cable
+* rod_end_bottom_side
+* rod_end_top_side
+* bottom_motor_mount
+* top_motor_mount
+* tool_head
+* servo_cover (esthetic purposes)
+* base_stick_cover
+* cam_block
+* cam_block_stick_cover
+
+Those parts must be printed so that the layer line is parallel the the section of the compliant feature. See this example bellow with the tool_head part:
+<img width="772" height="641" alt="image" src="https://github.com/user-attachments/assets/5b8c5a28-aff6-45ce-94c9-371b59011e62" />
+
+
 ## Laser cutting
 
 # Core_XY assembly
@@ -18,28 +36,23 @@
 | 10   | 1        | rod_end_top_side         |
 | 11   | 2        | Composite part 1         |
 | 12   | 1        | top_motor_mount          |
-| 13   | 1        | pre_bottom_plate         |
-| 14   | 1        | CAD_jig                  |
-| 15   | 1        | Tool_head_assembly       |
-| 15.1 | 1        | rack                     |
-| 15.2 | 1        | pinion                   |
-| 15.3 | 1        | magnet_hold              |
-| 15.4 | 1        | magnet_cap               |
-| 15.5 | 1        | tool_head                |
-| 15.6 | 1        | servo mg90s              |
-| 15.7 | 1        | pre_pinion               |
-| 15.8 | 1        | cable_chain_end          |
-| 16   | 1        | pre_acrylic              |
-| 17   | 2        | switch                   |
-| 18   | 1        | cable_mount_bottom_motor |
-| 19   | 3        | cable_chain_end          |
-| 20   | 1        | servo_cover              |
-| 21   | 1        | rod_slide_cable          |
-| 22   | 16       | pulley_bearing           |
-| 23   | 1        | x_cable_spacer           |
-| 24   | 1        | y_cable_spacer           |
-| 25   | 2        | reverse_belt_clip        |
-| 26   | 2        | belt_clip                |
+| 13   | 1        | Tool_head_assembly       |
+| 13.1 | 1        | rack                     |
+| 13.2 | 1        | pinion                   |
+| 13.3 | 1        | magnet_hold              |
+| 13.4 | 1        | tool_head                |
+| 13.5 | 1        | servo mg90s              |
+| 13.6 | 1        | pre_pinion               |
+| 13.7 | 1        | cable_chain_end          |
+| 13.8 | 1        | servo_cover              |
+| 14   | 1        | cable_mount_bottom_motor |
+| 15   | 3        | cable_chain_end          |
+| 16   | 1        | rod_slide_cable          |
+| 17   | 16       | pulley_bearing           |
+| 18   | 1        | x_cable_spacer           |
+| 19   | 1        | y_cable_spacer           |
+| 20   | 2        | reverse_belt_clip        |
+| 21   | 2        | belt_clip                |
 ## tool_head
 ## rod_slides
 ## motor mounts
