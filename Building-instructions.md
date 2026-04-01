@@ -3,8 +3,7 @@
 ## Laser cutting
 
 # Core_XY assembly
-## BOM
-
+## Gantry BOM
 ## tool_head
 ## rod_slides
 ## motor mounts
@@ -15,6 +14,10 @@
 ## Casing BOM
 
 # Camera mount assembly
-# Camera mount BOM
+## Camera mount BOM
 
 # Global assembly
+## Global BOM
+
+# Chess pieces assembly
+## Chess pieces bom
