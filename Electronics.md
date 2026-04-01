@@ -46,7 +46,7 @@ Two limit switches are used to home the X and Y axis. There is no need for fancy
 
 A debounce circuit was also designed so that no slight movement of the switch be detected as a press by the MCU.
 
-# Components for the PCB
+## Components for the PCB
 
 Since we wanted to make a PCB, we also needed to plan PCB components
 
