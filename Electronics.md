@@ -101,16 +101,19 @@ Since we want to be able to connect and disconnect the motors, LEDs and limit sw
 
 # Power management
 12V:
-
-* 
+* Stepper motor drivers
+* Fan
+* 12V LED
+* 12V to 5V buck converter
 
 5V:
-
-*
+* Servomotor
 
 3V3:
-
-*
+* Limit switches
+* Limit switches LEDs
+* 3V3 LED
+* Push button
 
 # Challenges and solutions
 wrong capacitor
