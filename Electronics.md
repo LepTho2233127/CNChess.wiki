@@ -97,6 +97,8 @@ Since we want to be able to connect and disconnect the motors, LEDs and limit sw
 
 # Schematic Design (KiCad)
 
+![schematic](<img width="928" height="791" alt="image" src="https://github.com/user-attachments/assets/d64e695f-511d-4236-9116-32129efd9f19" />)
+
 # PCB Layout (KiCad)
 
 # Power management
