@@ -46,19 +46,54 @@ Two limit switches are used to home the X and Y axis. There is no need for fancy
 
 A debounce circuit was also designed so that no slight movement of the switch be detected as a press by the MCU.
 
-## Components for the PCB
+# Components for the PCB
 
 Since we wanted to make a PCB, we also needed to plan PCB components
 
 ### Barrel Jack
 
+The barrel jack must be compatible with the power supply that was given to us. Its a 2.5mmX5.5mm barrel jack.
+
+[Barrel jack - Digikey](https://www.digikey.ca/en/products/detail/same-sky-formerly-cui-devices/PJ-102BH/408449)
+
 ### ON/OFF Switch
+
+To control the power in the circuit, we used a standard power switch NO.
+
+[ON/OFF - Digikey](https://www.digikey.ca/en/products/detail/adam-tech/SW-R2-1A-F-1-5/15284451)
+
+### Condensator
+
+We used 2 1000uf 16v capacitors for the motors.
+We used 2 0.1uf capacitor for the debounce.
+
+[1000uf capacitor - Digikey](https://www.digikey.ca/en/products/detail/rubycon/16YXJ1000MT810X16/3134825)
+[0.1uf capacitor - Digikey](https://www.digikey.ca/en/products/detail/vishay-beyschlag-draloric-bc-components/K104K10X7RF5UH5/2356754)
+
+> [!WARNING]
+> Check the rated voltage to make sure it wont burn up!
 
 ### Fan
 
-### LED
+We used a 12v DC fan to cool the motors.
+
+[Fan - Digikey](https://www.digikey.ca/en/products/detail/sunon-fans/HA40101V4-1000U-A99/6198728)
+
+### LEDs
+
+The LEDs are just regular, 5mm in diameter, green and yellow LEDs. We had to wire the legs to a connector to be more flexible with the PCB box design. 
+
+[Green LEDs - Digikey](https://www.digikey.ca/en/products/detail/kingbright/WP7113GD/1747662)
+[Yellow LEDs - Digikey](https://www.digikey.ca/en/products/detail/liteon/LTL-307Y/469829)
 
 ### Connectors
+
+Since we want to be able to connect and disconnect the motors, LEDs and limit switches, we used some JST-XH connectors. 
+
+[Connector kit with tool - Amazon](https://www.amazon.ca/dp/B0CH7SB4PC?ref=ppx_yo2ov_dt_b_fed_asin_title&th=1)
+
+> [!NOTE]
+> A crimping tool is required to use these connectors.
 
 # Schematic Design (KiCad)
 
