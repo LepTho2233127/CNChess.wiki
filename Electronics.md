@@ -7,9 +7,9 @@ The final product is a PCB that connects the microcontroller, the motors, the li
 <img width="750" height="450" alt="components_cnchess" src="https://github.com/user-attachments/assets/c52e9df7-bbc6-4489-953a-da7c9a84909d" />
 
 The image above shows the global system that was designed to bring this project to life.
+
 The brain of the system is an ESP-32 C3. It will receive commands from the serial port. 
 To control the movements in X and Y, NEMA 17 motors are used. Each of them uses a TMC2209 drive that feeds 12v to the motors.
-
 2 simple limit switches are used to allow homing of the X and Y axes.
 
 To control the magnet arm, a small 5v servo is used. Since we have 12v available for the motors, we used a 12v to 5v buck converter.
