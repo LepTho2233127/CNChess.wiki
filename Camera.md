@@ -1,1 +1,0 @@
-code used for the camera
