@@ -12,5 +12,9 @@
 ## belts and pulleys
 
 # Casing assembly
+## Casing BOM
+
 # Camera mount assembly
+# Camera mount BOM
+
 # Global assembly
