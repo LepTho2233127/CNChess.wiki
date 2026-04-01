@@ -116,6 +116,10 @@ Since we want to be able to connect and disconnect the motors, LEDs and limit sw
 * Push button
 
 # Challenges and solutions
+Since this was our first attempt at making a PCB, we knew there would some problems along the way.
+
+The first problem came when we ordered the components. We needed to buy the 1000uf capacitor rated for at least 12v. Unfortunately, we ordered some rated 6v... When we tested them on the breadboard, we plugged the power and they smoked and broke...
+
 wrong capacitor
 footprint resistors
 short circuited a fan
