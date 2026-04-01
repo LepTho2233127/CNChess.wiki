@@ -4,6 +4,42 @@
 
 # Core_XY assembly
 ## Gantry BOM
+| Item | Quantity | Name                     |
+|------|----------|--------------------------|
+| 1    | 2        | mobile_rod_hold          |
+| 2    | 1        | rod_slide                |
+| 3    | 8        | 10mm_linear_bearing      |
+| 4    | 2        | 492mm_rod                |
+| 5    | 2        | 563mm_rod                |
+| 6    | 8        | pulley_core              |
+| 7    | 8        | pulley                   |
+| 8    | 1        | rod_end_bottom_side      |
+| 9    | 1        | bottom_motor_mount       |
+| 10   | 1        | rod_end_top_side         |
+| 11   | 2        | Composite part 1         |
+| 12   | 1        | top_motor_mount          |
+| 13   | 1        | pre_bottom_plate         |
+| 14   | 1        | CAD_jig                  |
+| 15   | 1        | Tool_head_assembly       |
+| 15.1 | 1        | rack                     |
+| 15.2 | 1        | pinion                   |
+| 15.3 | 1        | magnet_hold              |
+| 15.4 | 1        | magnet_cap               |
+| 15.5 | 1        | tool_head                |
+| 15.6 | 1        | servo mg90s              |
+| 15.7 | 1        | pre_pinion               |
+| 15.8 | 1        | cable_chain_end          |
+| 16   | 1        | pre_acrylic              |
+| 17   | 2        | switch                   |
+| 18   | 1        | cable_mount_bottom_motor |
+| 19   | 3        | cable_chain_end          |
+| 20   | 1        | servo_cover              |
+| 21   | 1        | rod_slide_cable          |
+| 22   | 16       | pulley_bearing           |
+| 23   | 1        | x_cable_spacer           |
+| 24   | 1        | y_cable_spacer           |
+| 25   | 2        | reverse_belt_clip        |
+| 26   | 2        | belt_clip                |
 ## tool_head
 ## rod_slides
 ## motor mounts
@@ -12,21 +48,61 @@
 
 # Casing assembly
 ## Casing BOM
+| Item | Quantity | Name                |
+|------|----------|---------------------|
+| 1    | 1        | motor_side_floor    |
+| 2    | 1        | support_side_floor  |
+| 3    | 1        | window_side_1       |
+| 4    | 1        | window_side_2       |
+| 5    | 1        | slide_wall          |
+| 6    | 1        | top_support_1       |
+| 7    | 1        | top_support_3       |
+| 8    | 1        | top_support_2       |
+| 9    | 1        | top_1               |
+| 10   | 1        | top_2               |
+| 11   | 1        | slide               |
+| 12   | 1        | rocker_support      |
+| 13   | 1        | rocker              |
+| 14   | 1        | rocker_end          |
+| 15   | 1        | door                |
+| 16   | 2        | door_magnet_holder  |
+| 17   | 2        | floor_magnet_holder |
+| 18   | 14       | top_support_4       |
+| 19   | 1        | final_acrylic_shape |
+| 20   | 4        | acrylic window      |
+| 21   | 6        | straight_wall_mount |
+| 22   | 2        | corner_wall_mount   |
+| 23   | 2        | floor_plate         |
+| 24   | 1        | top_top_1           |
+| 25   | 1        | top_top_2           |
+| 26   | 1        | top_top_3           |
+| 27   | 1        | colomn              |
 
 # Camera mount assembly
 ## Camera mount BOM
+| Item | Quantity | Name                    |
+|------|----------|-------------------------|
+| 1    | 1        | 1in_stick               |
+| 2    | 1        | base                    |
+| 3    | 1        | base_stick_cover        |
+| 4    | 1        | internal_mounting_plate |
+| 5    | 1        | cam_block               |
+| 6    | 1        | cam_block_stick_cover   |
+| 7    | 1        | cam_pivot               |
+| 8    | 1        | magnificent_webcam      |
 
 # Global assembly
 ## Global BOM
-Item	Quantity	Name
-1	1	assembly casing
-2	1	assembly_core_xy
-3	1	electric_box_assembly
-4	1	camera mount assembly
-5	1	button
-6	1	button_contact
-7	1	button_washer
-8	1	button_nut
+| Item | Quantity | Name                  |
+|------|----------|-----------------------|
+| 1    | 1        | assembly casing       |
+| 2    | 1        | assembly_core_xy      |
+| 3    | 1        | electric_box_assembly |
+| 4    | 1        | camera mount assembly |
+| 5    | 1        | button                |
+| 6    | 1        | button_contact        |
+| 7    | 1        | button_washer         |
+| 8    | 1        | button_nut            |
 
 # Chess pieces assembly
 ## Chess pieces bom
