@@ -84,6 +84,7 @@ We used a 12V DC fan to cool the motors.
 The LEDs are just regular, 5mm in diameter, green and yellow LEDs. We had to wire the legs to a connector to be more flexible with the PCB box design. 
 
 [Green LEDs - Digikey](https://www.digikey.ca/en/products/detail/kingbright/WP7113GD/1747662)
+
 [Yellow LEDs - Digikey](https://www.digikey.ca/en/products/detail/liteon/LTL-307Y/469829)
 
 ### Connectors
@@ -130,8 +131,10 @@ ground planes
 # Challenges and solutions
 Since this was our first attempt at making a PCB, we knew there would be some problems along the way.
 
-## Wrong capacitors
+## Wrong components
 The first problem came when ordering the components. We needed to buy the 1000uF capacitors rated for at least 12V. We accidentally ordered some 6V rated capacitors instead... When we tested them on the breadboard, we plugged them to the rail 12V and they smoked, then broke... We had to order a second time and we made sure they were the right ones.
+
+We also didn't order the right barrel jack. We did not know that there was different sizes of barrel jack so we ordered without thinking about it. When it arrived, we realized that it wasn't the right size so there was no voltage.
 
 ## Wrong resistors footprint
 While assembling the PCB, we realized that we did not use the right footprint for the resistors... The holes were too close to one another and we had to place the resistance almost vertically.
