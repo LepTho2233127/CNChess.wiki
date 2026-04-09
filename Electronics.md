@@ -102,15 +102,17 @@ Since we want to be able to connect and disconnect the motors, LEDs and limit sw
 
 # PCB Layout (KiCad)
 
-Front layer:
+## Front layer:
 
 <img width="555" height="334" alt="Screenshot 2026-04-01 140541" src="https://github.com/user-attachments/assets/cc2d00e6-f339-4483-a0a5-fb9c790a2308" />
 
-Back layer:
+## Back layer:
 
 <img width="552" height="333" alt="Screenshot 2026-04-01 140813" src="https://github.com/user-attachments/assets/2d42d755-a726-4880-8c45-468ed84a206e" />
 
-Ground planes were added to the front and back layers to simplify routing, to allow a common reference to every components and to avoid ground loops and noise overall. Stitching vias were also placed to increase robustness against ESD and reduce noise in signal connections.
+## Ground planes
+
+Ground planes were added to the front and back layers to simplify routing, to allow a common reference to every component and to avoid ground loops and noise overall. Stitching vias were also placed to increase robustness against ESD and reduce noise in signal connections.
 
 # Power management
 12V:
@@ -140,7 +142,7 @@ We also didn't order the right barrel jack. We did not know that there was diffe
 While assembling the PCB, we realized that we did not use the right footprint for the resistors... The holes were too close to one another and we had to place the resistance almost vertically.
 
 ## Short circuited a fan
-When we were testing the PCB, we started by testing each parts individually to make sure we would not short anything. Unfortunately, we didn't double check the wiring of the fan and plugged it backwards... Some magic smoke got out...
+When we were testing the PCB, we started by testing each part individually to make sure we would not short anything. Unfortunately, we didn't double check the wiring of the fan and plugged it backwards... Some magic smoke got out...
 
 ## Added button tore a track
 When we were designing the PCB, we hadn't planned on having a button to end the player's turn. We wanted to end it on the user interface, but realized that it was not as fun as smashing a big button under the stress of the game. So we soldered one on an extra pin... Unfortunately, when soldering, the track might have overheated and it tore. We had to add a wire from the 3V3 pin to another 3V3 pin...
