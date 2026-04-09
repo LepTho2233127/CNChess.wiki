@@ -145,22 +145,47 @@ When we were testing the PCB, we started by testing each parts individually to m
 
 # Manufacturing and assembly
 
-After establishing the components we would need on the circuit, we could already order the majority of the components. We needed them early to be able to test the circuit design on breadboard. Simultaneously, we drew the schematic on KiCad and built the breadboard. This method allowed us to adjust the schematic in real time when an issue was encountered on the breadboard, like missing components for instance.
+After establishing the components we would need on the circuit, we could already order the majority of the components on DigiKey. We needed them early to be able to test the circuit design on breadboard. Simultaneously, we drew the schematic on KiCad and built the breadboard once the components were delivered. This method allowed us to adjust the schematic in real time when an issue was encountered on the breadboard, like missing components for instance. We invested time into the design phase to avoid mistakes, which would put us back a few weeks if the first version of the PCB had to be redone. We had to consider JLCPCB's lead and delivery time of about 2 to 3 weeks and our deadline of about a month and a half. We had one more try if the first one did not work out. If we failed, we would have to use the breadboard on the final product. Fortunately, the very first version of the PCB worked like a charm.
 
-made sure the pcb would work
-JLCPCB production time
-Had to respect deadlines
-Digikey for components
+* KiCad : designing software
+* DigiKey : components
+* JLCPCB : PCB manufacturing
 
 # Future improvements
 
-One of the things we would improve if we had more time on this project would be the PCB itself. In the second version of the PCB, we would add a couple of connectors for more buttons and switches in case we need to implement more in the future. We would also change the microcontroller so that more GPIO pins are available, again for the sake of future-proofness.
+One of the things we would improve if we had more time on this project would be the PCB itself. In the second version of the PCB, we would add a couple of connectors for more buttons and switches in case we need to implement more in the future. We would also change the microcontroller so that more GPIO pins are available, again for the sake of future-proofness. Finally, we would not connect the 5V ESP32 pin, for it is now unused.
 
 If this part of the project was to be started over, we would first sit down and build a list of specifications to avoid problems like soldering a push button directly on the MCU due to a lack of connector and space on the PCB.
 
 # ESP 32 pin mapping
 
+5V -> 5V test point
 
+3V3 -> 3V3 power rail
+
+GND -> GND
+
+PIN D0 -> X motor step pin
+
+PIN D1 -> X motor direction pin
+
+PIN D2 -> Y motor step pin
+
+PIN D3 -> Y motor direction pin
+
+PIN D4 (SDA) -> Y limit switch
+
+PIN D5 (SCL) -> X limit switch
+
+PIN D6 (TX) -> servomotor data pin
+
+PIN D7 (RX) -> NC
+
+PIN D8 (SCK) -> NC
+
+PIN D9 (MISO) -> NC
+
+PIN D10 (MOSI) -> NC
 
 # Datasheets
 
