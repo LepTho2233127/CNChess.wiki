@@ -77,8 +77,11 @@ Place the 4 linear bearings in the large compliant holes and secure them by scre
 
 Finish the tool_head_assembly for now by screwing in the cable chain mount using 2 10 mm flat-head M3 screws.
 
+<img width="785" height="492" alt="tool_head_4" src="https://github.com/user-attachments/assets/1dac9199-369c-45d1-9166-840ab453f228" />
 
 ## rod_slides
+
+
 ## motor mounts
 ## pull toghether
 ## belts and pulleys
