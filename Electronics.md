@@ -58,13 +58,13 @@ The barrel jack must be compatible with the power supply that was given to us. I
 
 ### ON/OFF Switch
 
-To control the power in the circuit, we used a standard power switch NO.
+To control the power in the circuit, we used a standard normally-open power switch.
 
 [ON/OFF - Digikey](https://www.digikey.ca/en/products/detail/adam-tech/SW-R2-1A-F-1-5/15284451)
 
 ### Condensator
 
-We used x2 1000uf 16v capacitors for the motors and x2 0.1uf capacitor for the debounce.
+We used two 1000uF 16V capacitors for the motors and x2 0.1uF capacitor for the debounce.
 
 [1000uf capacitor - Digikey](https://www.digikey.ca/en/products/detail/rubycon/16YXJ1000MT810X16/3134825)
 
@@ -75,7 +75,7 @@ We used x2 1000uf 16v capacitors for the motors and x2 0.1uf capacitor for the d
 
 ### Fan
 
-We used a 12v DC fan to cool the motors.
+We used a 12V DC fan to cool the motors.
 
 [Fan - Digikey](https://www.digikey.ca/en/products/detail/sunon-fans/HA40101V4-1000U-A99/6198728)
 
@@ -140,10 +140,13 @@ While assembling the PCB, we realized that we did not use the right footprint fo
 ## Short circuited a fan
 When we were testing the PCB, we started by testing each parts individually to make sure we would not short anything
 
-## added button tore a track
+## Added button tore a track
 
 
 # Manufacturing and assembly
+
+After establishing the components we would need on the circuit, we could already order the majority of the components. We needed them early to be able to test the circuit design on breadboard. Simultaneously, we drew the schematic on KiCad and built the breadboard. This method allowed us to adjust the schematic in real time when an issue was encountered on the breadboard, like missing components for instance.
+
 made sure the pcb would work
 JLCPCB production time
 Had to respect deadlines
