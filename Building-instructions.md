@@ -60,18 +60,23 @@ The playing region and the side windows are made of 2mm thick acrylic sheets and
 | 22   | 2        | GT2_20T_pulley           |
 ## tool_head
 Start by taking the tool_head part and putting in 2 M3 brass heated thread inserts ("M3 inserts" for short) in the yellow circled holes. Also put 6 M3 nuts down the blue circled holes.
+
 <img width="841" height="708" alt="tool_head_1" src="https://github.com/user-attachments/assets/5ed357f3-f31e-4985-b23a-d7ad61b5022b" />
 
-Put in the 9g servo from the front and then the servo_cover from the top.
+Put in the 9g servo from the front and then the servo_cover from the top. Fasten the cover with 2 10 mm socket-head M3 screws.
+
 <img width="1033" height="710" alt="image" src="https://github.com/user-attachments/assets/a077f173-469f-4d08-ab63-bd1527f23dba" />
 
 Put in 2 M2 nuts from the top and bottom to end in the blue circles (the image is a section view) and 2 10 mm socket_head M2 where the blue arrows point.
 
 <img width="642" height="650" alt="tool_head_2" src="https://github.com/user-attachments/assets/4e07503a-fca3-4edd-83a7-32de947f8ea8" />
 
-
 Place the 4 linear bearings in the large compliant holes and secure them by screwing in 4 30 mm socket-head M3 srews down the blue circled holes.
+
 <img width="674" height="505" alt="tool_head_3" src="https://github.com/user-attachments/assets/a56d5470-2d45-48b4-a31e-e5fa891f182d" />
+
+Finish the tool_head_assembly for now by screwing in the cable chain mount using 2 10 mm flat-head M3 screws.
+
 
 ## rod_slides
 ## motor mounts
