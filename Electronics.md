@@ -110,7 +110,7 @@ Back layer:
 
 <img width="552" height="333" alt="Screenshot 2026-04-01 140813" src="https://github.com/user-attachments/assets/2d42d755-a726-4880-8c45-468ed84a206e" />
 
-ground planes
+Ground planes were added to the front and back layers to simplify routing, to allow a common reference to every components and to avoid ground loops and noise overall. Stitching vias were also placed to increase robustness against ESD and reduce noise in signal connections.
 
 # Power management
 12V:
