@@ -66,7 +66,12 @@ Put in the 9g servo from the front and then the servo_cover from the top.
 <img width="1033" height="710" alt="image" src="https://github.com/user-attachments/assets/a077f173-469f-4d08-ab63-bd1527f23dba" />
 
 Put in 2 M2 nuts from the top and bottom to end in the blue circles (the image is a section view) and 2 10 mm socket_head M2 where the blue arrows point.
+
 <img width="642" height="650" alt="tool_head_2" src="https://github.com/user-attachments/assets/4e07503a-fca3-4edd-83a7-32de947f8ea8" />
+
+
+Place the 4 linear bearings in the large compliant holes and secure them by screwing in 4 30 mm socket-head M3 srews down the blue circled holes.
+<img width="674" height="505" alt="tool_head_3" src="https://github.com/user-attachments/assets/a56d5470-2d45-48b4-a31e-e5fa891f182d" />
 
 ## rod_slides
 ## motor mounts
