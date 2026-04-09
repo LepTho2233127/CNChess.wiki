@@ -62,6 +62,9 @@ The playing region and the side windows are made of 2mm thick acrylic sheets and
 Start by taking the tool_head part and putting in 2 M3 brass heated thread inserts ("M3 inserts" for short) in the yellow circled holes. Also put 6 M3 nuts down the blue circled holes.
 <img width="841" height="708" alt="tool_head_1" src="https://github.com/user-attachments/assets/5ed357f3-f31e-4985-b23a-d7ad61b5022b" />
 
+Put in the 9g servo from the front and then the servo cover from the top.
+<img width="1033" height="710" alt="image" src="https://github.com/user-attachments/assets/a077f173-469f-4d08-ab63-bd1527f23dba" />
+
 ## rod_slides
 ## motor mounts
 ## pull toghether
