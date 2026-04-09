@@ -13,8 +13,8 @@ _It is important that the camera is firmly secured and won't move after the cali
 4. The pop-up window will close and the calibration points are saved.
 5. The camera is now ready to detect the player's move.
 
-<img width="614" height="540" alt="window_calib" src="https://github.com/user-attachments/assets/c97f3963-c3ab-4cf0-b913-d754a385a627" />
+<img width="614" height="540" alt="window_calib" src="https://github.com/user-attachments/assets/c97f3963-c3ab-4cf0-b913-d754a385a627" /> 
+<img width="537" height="537" alt="image" src="https://github.com/user-attachments/assets/7e6cfb32-37f6-4b01-8edb-4a98cbe5cd97" />
 
-<img width="661" height="662" alt="image" src="https://github.com/user-attachments/assets/3a584fa6-bb5f-4fe4-b2b5-7b2a816466d7" />
 
 
