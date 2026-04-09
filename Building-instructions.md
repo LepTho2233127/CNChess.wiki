@@ -88,6 +88,11 @@ Place in 2 linear bearings in the large holes. Also put in 4 15 mm socket-head M
 
 <img width="1070" height="336" alt="rod_slide_2" src="https://github.com/user-attachments/assets/08df6eb8-f0a2-4a32-82cc-79a9e5d0dc1e" />
 
+Repeat the steps up to now on the second rod slide.
+Place 2 cable chain ends and their spacers on the rod_slide and fasten them with 2 more M3 nuts, 2 25 mm flat-head M3, 2 18 mm flat-head M3 and 2 15 mm socket-head M3 screws.
+
+<img width="576" height="382" alt="image" src="https://github.com/user-attachments/assets/ef8cf0fc-b503-4525-9645-2f746a7cbd0a" />
+ 
 ## rod_ends
 ## motor mounts
 ## pull toghether
