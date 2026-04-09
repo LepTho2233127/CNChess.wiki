@@ -80,8 +80,11 @@ Finish the tool_head_assembly for now by screwing in the cable chain mount using
 <img width="785" height="492" alt="tool_head_4" src="https://github.com/user-attachments/assets/1dac9199-369c-45d1-9166-840ab453f228" />
 
 ## rod_slides
+Put toghether the rod_slide_cable and the mobile_rod_hold part. Then place 10 M3 nuts down the holes in the next figure.
 
-
+<img width="1034" height="716" alt="rod_slide_1" src="https://github.com/user-attachments/assets/fcc75352-fc6b-4563-9842-c7002cee87b5" />
+ 
+## rod_ends
 ## motor mounts
 ## pull toghether
 ## belts and pulleys
