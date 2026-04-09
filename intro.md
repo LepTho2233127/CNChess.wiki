@@ -68,7 +68,7 @@ An open-source automated chess system that combines robotics, computer vision, a
 ## Quick Start
 
 ### 1. Prerequisites
-- [ ] Hardware assembled (see [Hardware Assembly Guide](docs/setup/01_HARDWARE_ASSEMBLY.md))
+- [ ] Hardware assembled (see [Hardware Assembly Guide](Building-Instructions))
 - [ ] Python 3.8+ installed
 - [ ] Serial port available
 
