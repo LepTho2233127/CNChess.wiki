@@ -56,7 +56,7 @@ An open-source automated chess system that combines robotics, computer vision, a
 - MG90s servo motor
 - Webcam (720p or higher recommended)
 - Chess board (see [Building Instructions](Building-instructions))
-- Assorted electronics (see [Electronics](Electronics))
+- Assorted electronics (see [Electronics](Component-selection))
 
 ### Software
 - **Python 3.8+** (with PyQt6, OpenCV, python-chess)
