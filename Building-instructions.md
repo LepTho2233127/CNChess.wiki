@@ -80,10 +80,14 @@ Finish the tool_head_assembly for now by screwing in the cable chain mount using
 <img width="785" height="492" alt="tool_head_4" src="https://github.com/user-attachments/assets/1dac9199-369c-45d1-9166-840ab453f228" />
 
 ## rod_slides
-Put toghether the rod_slide_cable and the mobile_rod_hold part. Then place 10 M3 nuts down the holes in the next figure.
+Put toghether the rod_slide_cable and the mobile_rod_hold part by the dove tail joint. Then place 10 M3 nuts down the holes in the next figure.
 
 <img width="1034" height="716" alt="rod_slide_1" src="https://github.com/user-attachments/assets/fcc75352-fc6b-4563-9842-c7002cee87b5" />
- 
+
+Place in 2 linear bearings in the large holes. Also put in 4 15 mm socket-head M3 screws in the blue circled holes.
+
+<img width="1070" height="336" alt="rod_slide_2" src="https://github.com/user-attachments/assets/08df6eb8-f0a2-4a32-82cc-79a9e5d0dc1e" />
+
 ## rod_ends
 ## motor mounts
 ## pull toghether
