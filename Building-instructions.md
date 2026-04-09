@@ -59,6 +59,8 @@ The playing region and the side windows are made of 2mm thick acrylic sheets and
 | 21   | 2        | belt_clip                |
 | 22   | 2        | GT2_20T_pulley           |
 ## tool_head
+Start by taking the tool_head part and putting in 2 M3 brass heated thread inserts ("M3 inserts" for short) in the yellow circled holes. Also put 6 M3 nuts down the blue circled holes.
+<img width="841" height="708" alt="tool_head_1" src="https://github.com/user-attachments/assets/5ed357f3-f31e-4985-b23a-d7ad61b5022b" />
 
 ## rod_slides
 ## motor mounts
