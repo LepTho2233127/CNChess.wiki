@@ -131,17 +131,16 @@ ground planes
 Since this was our first attempt at making a PCB, we knew there would be some problems along the way.
 
 ## Wrong capacitors
-The first problem came when ordering the components. We needed to buy the 1000uf capacitors rated for at least 12v. Unfortunately, we ordered some capacitor rated 6v... When we tested them on the breadboard, we plugged the 12v and they smoked then broke...
-We had to order a second time and we made sure they were the right ones.
+The first problem came when ordering the components. We needed to buy the 1000uf capacitors rated for at least 12v. Unfortunately, we ordered some capacitor rated 6v... When we tested them on the breadboard, we plugged the 12v and they smoked, then broke... We had to order a second time and we made sure they were the right ones.
 
 ## Wrong resistors footprint
-While assembling the PCB, we realized that we did not use the right footprint for the resistors. The holes were too close and we had to place the resistance vertically.
+While assembling the PCB, we realized that we did not use the right footprint for the resistors... The holes were too close and we had to place the resistance vertically.
 
 ## Short circuited a fan
-When we were testing the PCB, we started by testing each parts individually to make sure we would not short anything
+When we were testing the PCB, we started by testing each parts individually to make sure we would not short anything. Unfortunately, we didn't double check the wiring of the fan and pluged it backwards... Some magic fumes got out...
 
 ## Added button tore a track
-
+When we were planning the PCB, we hadn't planned on having a button to end the turn. We wanted to end it on screen but realized that it was not as fun as smashing a big button under the stress of the game. So we soldered one on an extra pin... Unfortunately, when soldering, the track might have overheated and it broke. We had to add a wire from the 3v3 pin to another 3v3 pin...
 
 # Manufacturing and assembly
 
