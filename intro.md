@@ -55,7 +55,7 @@ An open-source automated chess system that combines robotics, computer vision, a
 - Stepper motors (NEMA 17)
 - MG90s servo motor
 - Webcam (720p or higher recommended)
-- Chess board (see [Hardware Assembly Guide](wiki/Building-instructions))
+- Chess board (see [Hardware Assembly Guide](wiki/code))
 - Assorted electronics (power supply, limit switches, etc.)
 
 ### Software
