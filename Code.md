@@ -17,4 +17,24 @@ _It is important that the camera is firmly secured and won't move after the cali
 <img width="344" height="344" alt="image" src="https://github.com/user-attachments/assets/7e6cfb32-37f6-4b01-8edb-4a98cbe5cd97" />
 
 
+# Introduction
+
+
+# System Overview
+## Python
+## Embeded
+
+
+# Library selection
+
+
+# Challenges and solutions
+
+
+# Manufacturing and assembly
+
+
+# Future improvements
+
+
 
