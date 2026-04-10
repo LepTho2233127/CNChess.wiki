@@ -6,7 +6,6 @@
 
 An open-source automated chess system that combines robotics, computer vision, and a Stockfish powered algorithm to play against you.
 
-[📖 Documentation](#documentation) • [🚀 Quick Start](#quick-start)
 
 </div>
 
