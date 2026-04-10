@@ -96,11 +96,14 @@ Place 2 cable chain ends and their spacers on the rod_slide and fasten them with
 ## rod_ends
 Put M3 inserts in the yellow circled holes and M3 nuts in the blue ones.
 
-|<img width="417" height="306" alt="rod_end_1" src="https://github.com/user-attachments/assets/9077f988-71b0-44e3-b867-b9803cba372d" />|<img width="415" height="288" alt="rod_end_2" src="https://github.com/user-attachments/assets/e48b2e4b-da8d-46be-9ffe-b6e886a93264" />|
-
-
+<img width="417" height="306" alt="rod_end_1" src="https://github.com/user-attachments/assets/9077f988-71b0-44e3-b867-b9803cba372d" /> <img width="415" height="288" alt="rod_end_2" src="https://github.com/user-attachments/assets/e48b2e4b-da8d-46be-9ffe-b6e886a93264" />
 
 ## motor mounts
+Put M3 inserts in the yellow circled holes and M3 nuts in the blue ones.
+<img width="313" height="282" alt="motor_mount_!" src="https://github.com/user-attachments/assets/4bc2f598-0a98-483d-817b-cc3568824488" /> 
+<img width="484" height="358" alt="motor_mount_2" src="https://github.com/user-attachments/assets/9616c8b8-d549-4bd0-ba88-1efa8a4d116d" />
+
+
 ## pull toghether
 ## belts and pulleys
 
