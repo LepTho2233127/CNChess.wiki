@@ -100,10 +100,16 @@ Put M3 inserts in the yellow circled holes and M3 nuts in the blue ones.
 
 ## motor mounts
 Put M3 inserts in the yellow circled holes and M3 nuts in the blue ones.
-<img width="313" height="282" alt="motor_mount_!" src="https://github.com/user-attachments/assets/4bc2f598-0a98-483d-817b-cc3568824488" /> 
+
+<img width="413" height="382" alt="motor_mount_!" src="https://github.com/user-attachments/assets/4bc2f598-0a98-483d-817b-cc3568824488" /> 
 <img width="484" height="358" alt="motor_mount_2" src="https://github.com/user-attachments/assets/9616c8b8-d549-4bd0-ba88-1efa8a4d116d" />
 
+Screw in both NEMA 17 stepper motors using 8 8 mm socket-head M3 screws.
 
+<img width="476" height="450" alt="image" src="https://github.com/user-attachments/assets/96afab66-8c7d-4f88-877e-8e4fa64f6617" />
+<img width="450" height="400" alt="image" src="https://github.com/user-attachments/assets/3bd4ff1e-05a1-4850-b9f7-3ce8b55b14b8" />
+
+ 
 ## pull toghether
 ## belts and pulleys
 
