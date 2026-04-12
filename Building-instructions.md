@@ -131,6 +131,21 @@ Place the cable chain holder on the motor mount and fasten it with a 10 mm socke
  
 ## belts and pulleys
 
+Each idler pulley is made with:
+* pulley
+* pulley_core
+* 2x pulley_bearing
+* M3 washer
+* 14 mm flat-head M3
+* M3 nut (suposed to be already there)
+
+<img width="465" height="631" alt="image" src="https://github.com/user-attachments/assets/0501e2a1-a7d6-4d77-bb24-d5705957c388" />
+
+Place idler pulleys on top of the core_xy assembly in the blue regions and under in the yellow ones.
+
+<img width="693" height="768" alt="core_2" src="https://github.com/user-attachments/assets/770a53e7-be4e-43a7-a4c8-240c4ff36c76" />
+
+
 # Casing assembly
 ## Casing BOM
 | Item | Quantity | Name                |
