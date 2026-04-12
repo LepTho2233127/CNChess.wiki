@@ -116,11 +116,19 @@ Prepare the cable chain end holder, but don't install it yet. Put in an insert i
 ## pull toghether
 
 Grab the 4 Ø10 mm linear rods and insert the two 492 mm long ones in the tool_head.
+
 Place the two rod_slides at the ends of those rods and lock them in place using the locking screws at the bottom.
 
+<img width="1078" height="345" alt="image" src="https://github.com/user-attachments/assets/6e4d6838-1e05-43ee-b669-92c675844385" />
 
+Insert the 563 mm rods in the rod_slides, place the rod_ends and motor_mounts at the extremeties. Fasten them using 4 15 mm socket-head M3 screws in the circled areas.
 
+<img width="724" height="768" alt="core_1" src="https://github.com/user-attachments/assets/fc767057-2bd1-415e-9ce4-90a4199a347e" />
 
+Place the cable chain holder on the motor mount and fasten it with a 10 mm socket-head M3 screw.
+
+<img width="518" height="615" alt="motor_mount_3" src="https://github.com/user-attachments/assets/96760a83-c553-4e0b-b5d9-df0b6b12c45b" />
+ 
 ## belts and pulleys
 
 # Casing assembly
