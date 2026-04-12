@@ -109,11 +109,18 @@ Screw in both NEMA 17 stepper motors using 8 10 mm socket-head M3 screws.
 <img width="476" height="450" alt="image" src="https://github.com/user-attachments/assets/96afab66-8c7d-4f88-877e-8e4fa64f6617" />
 <img width="450" height="400" alt="image" src="https://github.com/user-attachments/assets/3bd4ff1e-05a1-4850-b9f7-3ce8b55b14b8" />
 
-Prepare the cable chain end holder, but don't install it yet. Put in an insert in the bottom hole and fasten the cable_chain_end the same way the others are installed using 2 xx mm flat-head M3 screws and nuts.
+Prepare the cable chain end holder, but don't install it yet. Put in an insert in the bottom hole and fasten the cable_chain_end the same way the others are installed using 2 8 mm flat-head M3 screws and nuts.
 
 <img width="440" height="515" alt="cable_chain_support" src="https://github.com/user-attachments/assets/ccfe64ae-8511-4a7b-8854-422265092c67" />
 
 ## pull toghether
+
+Grab the 4 Ø10 mm linear rods and insert the two 492 mm long ones in the tool_head.
+Place the two rod_slides at the ends of those rods and lock them in place using the locking screws at the bottom.
+
+
+
+
 ## belts and pulleys
 
 # Casing assembly
