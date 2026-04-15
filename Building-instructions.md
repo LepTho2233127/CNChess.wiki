@@ -187,6 +187,20 @@ At this point you may want to start the Casing assembly and come back after.
 
 ## camera mount
 
+Fasten the cam_block and cam_block_stick_cover parts toghether using 4 15 mm socket-head M3 screws and nuts in the blue circled holes. You can also place an M5 nut in the yellow one.
+
+<img width="842" height="633" alt="cam_2" src="https://github.com/user-attachments/assets/bc8938d9-7956-46ce-8387-dac2f82c3dec" />
+
+Our camera is an old Logitech webcam that we drilled to mount. We suggest you to modify the cam_pivot part to better fit your camera (or use some tape).
+Mount the cam_pivot part using a 15 mm socket-head M5.
+
+<img width="916" height="608" alt="image" src="https://github.com/user-attachments/assets/1c4f29f1-a0e9-46f6-aee7-784ee6ca2fc7" />
+
+You are now ready to assemble the camera mount in its entirety by fastening the base and the camera mount to a 1 inch diameter stick. The length of this part depends on your camera needs. Ours is about 36"
+
+<img width="423" height="467" alt="image" src="https://github.com/user-attachments/assets/883f07fe-8ff5-44f5-9763-2d09b3904a19" />
+
+
 # Casing assembly
 ## Casing BOM
 | Item | Quantity | Name                |
