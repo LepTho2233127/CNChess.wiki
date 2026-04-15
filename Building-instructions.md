@@ -25,6 +25,41 @@ The rocker end is made of 95A TPU.
 The wooden sheets making the casing of the chess board are 3/16" thick or 4.6mm with the ones we had. All of the exported DXFs are from the visible face of the boards, it is important to keep in mind when placing the plancks in the laser cutter to always have the good side up and create a prettier casing.
 
 The playing region and the side windows are made of 2mm thick acrylic sheets and the actual playing surface is a vinyl sticker.
+# What to buy?
+| Item | Description                      | Qty            |
+|------|----------------------------------|----------------|
+| 1    | M3 nut                           |            120 |
+| 2    | SH M3 30mm                       |              5 |
+| 3    | SH M3 10mm                       |             70 |
+| 4    | SH M3  15mm                      |             30 |
+| 5    | SH M3 20mm                       |              5 |
+| 6    | SH M3 8mm                        |             25 |
+| 7    | SH M3 4 mm                       |              5 |
+| 8    | FH M3 18 mm                      |              5 |
+| 9    | FH M3 25mm                       |              5 |
+| 10   | FH M3 8mm                        |              5 |
+| 11   | FH M3 14mm                       |             10 |
+| 12   | M2 nut                           |              5 |
+| 13   | SH M2 10mm                       |             15 |
+| 14   | SH M2 8mm                        |              5 |
+| 15   | M5 nut                           |              1 |
+| 16   | SH M5 15mm                       |              1 |
+| 17   | FH M4 20mm                       |             32 |
+| 18   | M3 insert kit                    | min 40 inserts |
+| 19   | Pulley_bearing (I6O10H3)         |             18 |
+| 20   | Ø10mm 492mm long linear rod      |              2 |
+| 21   | Ø10mm 563mm long linear rod      |              2 |
+| 22   | Øin 10mm Øout19mm linear bearing |              8 |
+| 23   | 20T GT2 pulley                   |              2 |
+| 24   | GT2 belt                         |             5m |
+| 25   | usb webcam                       |              1 |
+| 26   | Ø6mm D-shaft 80mm long           |              1 |
+| 27   | Ø6mm D-shaft set-screw ring      |              1 |
+| 28   | 4' long Ø1" stick                |              1 |
+| 29   | Cable chain links                |             84 |
+| 30   | Cable chain end links            |              4 |
+
+Item 1 to 17 are nuts and screws for the whole assembly (SH = socket-head, FH = flat-head).
 
 # Core_XY assembly
 ## Gantry BOM
