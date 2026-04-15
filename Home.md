@@ -68,9 +68,10 @@ An open-source automated chess system that combines robotics, computer vision, a
 
 ### 1. Prerequisites
 - [ ] Hardware assembled (see [Building Instructions](Building-instructions))
-- [ ] Python 3.8+ installed
 - [ ] Serial port available
 
-### 2. Clone & Install
-```bash
-git clone
+### 2. Set up code
+Information to set up for software development is available in the [README.md](https://github.com/LepTho2233127/CNChess/blob/main/README.md)
+
+### 3. PLAY :)
+Connect your computer to the camera and to the ESP-32 and play the game
