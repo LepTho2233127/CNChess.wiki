@@ -19,6 +19,8 @@ Those parts must be printed so that the layer line is parallel the the section o
 
 The internal_mounting_plate for the camera mount is designed with internal M3 nuts that must be inserted mid-print. The user must add a pause to their print in order to add those nuts.
 
+The rocker end is made of 95A TPU.
+
 ## Laser cutting
 The wooden sheets making the casing of the chess board are 3/16" thick or 4.6mm with the ones we had. All of the exported DXFs are from the visible face of the boards, it is important to keep in mind when placing the plancks in the laser cutter to always have the good side up and create a prettier casing.
 
@@ -260,8 +262,18 @@ Use 2 straight_wall_mount, 1 corner_wall_mount, 2 acrylic_windows, 10 10 mm sock
 
 <img width="1036" height="363" alt="image" src="https://github.com/user-attachments/assets/196a7a40-935a-4ca9-bd8c-283c65110704" />
 
-## slide
+Fasten the door_magnet_holders to the door using 4 8 mm socket-head M3 screws.
 
+<img width="1087" height="378" alt="image" src="https://github.com/user-attachments/assets/7b99b2c4-e5f8-4c21-876f-2a175ca9e3cd" />
+
+## slide
+Put in 2 pulley bearings in the rocker part.
+
+<img width="559" height="579" alt="image" src="https://github.com/user-attachments/assets/13a119ef-4351-4fb9-b58f-57261ebfe6ed" />
+
+Insert a 80 mm long Ø6 mm D-shaft in the rocker_support part and place in the rocker and locking ring on the D-shaft.
+
+<img width="757" height="507" alt="image" src="https://github.com/user-attachments/assets/8b4d1826-7004-43b3-9232-f6e26db552b4" />
 
 ## pull together
 
