@@ -275,9 +275,16 @@ Insert a 80 mm long Ø6 mm D-shaft in the rocker_support part and place in the r
 
 <img width="757" height="507" alt="image" src="https://github.com/user-attachments/assets/8b4d1826-7004-43b3-9232-f6e26db552b4" />
 
+Also fasten 2 straight_wall_mount parts to the slide wall and make sure that the base of the camera mount is installed.
+
 ## pull together
+Fasten the walls to the floor and bolt the slide walls corners using 10 mm socket-head M3 screws and nuts.
+
+<img width="1042" height="497" alt="image" src="https://github.com/user-attachments/assets/dfc1aa8f-3345-4ec3-b2d9-0c387d59dfa9" />
 
 # Global assembly
+
+
 ## Global BOM
 | Item | Quantity | Name                  |
 |------|----------|-----------------------|
