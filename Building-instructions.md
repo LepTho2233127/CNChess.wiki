@@ -145,6 +145,23 @@ Place idler pulleys on top of the core_xy assembly in the blue regions and under
 
 <img width="693" height="768" alt="core_2" src="https://github.com/user-attachments/assets/770a53e7-be4e-43a7-a4c8-240c4ff36c76" />
 
+Place 20T Gt2 pulleys on each motors at the same height of the other pulleys.
+
+Place the top belt following the path in the next picture and clip the ends using the appropriate belt clips parts.
+
+<img width="708" height="775" alt="top_belt" src="https://github.com/user-attachments/assets/3c113976-196a-46bd-a32f-f41793f57314" />
+
+PHOTO BELT CLIP
+
+You can also place an M3 nut at each belt end and screw in a socket-head M3 from the side to ajust tension. Leave it pretty loose for now to ease the installation in the casing. Those screws must be as short as possible to avoid the idler pulleys so their size depends on the belt length.
+
+Repeat the past steps for the bottom belt following this belt path.
+
+<img width="708" height="775" alt="bottom_belt" src="https://github.com/user-attachments/assets/72d594bf-3b99-4515-8131-4f319cf8f38f" />
+
+Prepare 2 cable chains of each xx and xx links and place them according to this picture.
+
+PHOTO CABLE CHAINS
 
 # Casing assembly
 ## Casing BOM
