@@ -80,7 +80,7 @@ Finish the tool_head_assembly for now by screwing in the cable chain mount using
 <img width="785" height="492" alt="tool_head_4" src="https://github.com/user-attachments/assets/1dac9199-369c-45d1-9166-840ab453f228" />
 
 ## rod_slides
-Put toghether the rod_slide_cable and the mobile_rod_hold part by the dove tail joint. Then place 10 M3 nuts down the holes in the next figure.
+Put together the rod_slide_cable and the mobile_rod_hold part by the dove tail joint. Then place 10 M3 nuts down the holes in the next figure.
 
 <img width="1034" height="716" alt="rod_slide_1" src="https://github.com/user-attachments/assets/fcc75352-fc6b-4563-9842-c7002cee87b5" />
 
@@ -113,7 +113,7 @@ Prepare the cable chain end holder, but don't install it yet. Put in an insert i
 
 <img width="440" height="515" alt="cable_chain_support" src="https://github.com/user-attachments/assets/ccfe64ae-8511-4a7b-8854-422265092c67" />
 
-## pull toghether
+## pull together
 
 Grab the 4 Ø10 mm linear rods and insert the two 492 mm long ones in the tool_head.
 
@@ -187,7 +187,7 @@ At this point you may want to start the Casing assembly and come back after.
 
 ## camera mount
 
-Fasten the cam_block and cam_block_stick_cover parts toghether using 4 15 mm socket-head M3 screws and nuts in the blue circled holes. You can also place an M5 nut in the yellow one.
+Fasten the cam_block and cam_block_stick_cover parts together using 4 15 mm socket-head M3 screws and nuts in the blue circled holes. You can also place an M5 nut in the yellow one.
 
 <img width="842" height="633" alt="cam_2" src="https://github.com/user-attachments/assets/bc8938d9-7956-46ce-8387-dac2f82c3dec" />
 
@@ -243,8 +243,6 @@ Wait until those parts properly solid and then glue the top_1 and 2 parts on abo
 
 <img width="1242" height="595" alt="image" src="https://github.com/user-attachments/assets/c9c77cd8-1aeb-4f23-9a71-97d1d05afa71" />
 
-## Casing
-
 Prepare these parts by placing M3 inserts in the appropriate holes:
 * slide
 * rocker_support
@@ -252,7 +250,20 @@ Prepare these parts by placing M3 inserts in the appropriate holes:
 * door_magnet_holder
 * colomn
 
+## floor
+Fasten the floor_plate parts, colomn and floor_magnet_holders using 15 8 mm socket-head M3 scres and 8 M3 nuts.
 
+<img width="732" height="531" alt="image" src="https://github.com/user-attachments/assets/11a21d2d-68ba-4861-b48a-e9b7f75495bd" />
+
+## walls
+Use 2 straight_wall_mount, 1 corner_wall_mount, 2 acrylic_windows, 10 10 mm socket-head M3 screws and nuts per wall to make them like the following figure.
+
+<img width="1036" height="363" alt="image" src="https://github.com/user-attachments/assets/196a7a40-935a-4ca9-bd8c-283c65110704" />
+
+## slide
+
+
+## pull together
 
 # Global assembly
 ## Global BOM
