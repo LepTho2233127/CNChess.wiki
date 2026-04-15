@@ -1,3 +1,6 @@
+# Code documentation
+Documentation of the entire code and its general structure is available [docs](https://leptho2233127.github.io/CNChess/)
+
 # Camera
 For this project, a camera is used to automatically detect the move made by the player. The camera can be any standard web-cam. The one we used is a Logitech C270 HD Webcam. It is plugged directly into the laptop running the python code.
 ### Calibration of the camera
