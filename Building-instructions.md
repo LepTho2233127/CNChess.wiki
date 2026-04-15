@@ -163,6 +163,30 @@ Prepare 2 cable chains of each xx and xx links and place them according to this 
 
 PHOTO CABLE CHAINS
 
+
+# Camera mount assembly
+## Camera mount BOM
+| Item | Quantity | Name                    |
+|------|----------|-------------------------|
+| 1    | 1        | 1in_stick               |
+| 2    | 1        | base                    |
+| 3    | 1        | base_stick_cover        |
+| 4    | 1        | internal_mounting_plate |
+| 5    | 1        | cam_block               |
+| 6    | 1        | cam_block_stick_cover   |
+| 7    | 1        | cam_pivot               |
+| 8    | 1        | magnificent_webcam      |
+
+## base
+Put 6 M3 nuts at the back of the base part. Ligntly screw in the base_stick_caver part using 6 15 mm socket-head screws (yellow circles).
+Take the slide_wall part from the casing and add the base and internal mounting plate parts to it by fastening them with 4 20 mm socket-head M3 screws (blue circles).
+
+<img width="1036" height="524" alt="cam_1" src="https://github.com/user-attachments/assets/84120866-19df-4191-b277-026b400597f1" />
+ 
+At this point you may want to start the Casing assembly and come back after.
+
+## camera mount
+
 # Casing assembly
 ## Casing BOM
 | Item | Quantity | Name                |
@@ -194,19 +218,6 @@ PHOTO CABLE CHAINS
 | 25   | 1        | top_top_2           |
 | 26   | 1        | top_top_3           |
 | 27   | 1        | colomn              |
-
-# Camera mount assembly
-## Camera mount BOM
-| Item | Quantity | Name                    |
-|------|----------|-------------------------|
-| 1    | 1        | 1in_stick               |
-| 2    | 1        | base                    |
-| 3    | 1        | base_stick_cover        |
-| 4    | 1        | internal_mounting_plate |
-| 5    | 1        | cam_block               |
-| 6    | 1        | cam_block_stick_cover   |
-| 7    | 1        | cam_pivot               |
-| 8    | 1        | magnificent_webcam      |
 
 # Global assembly
 ## Global BOM
