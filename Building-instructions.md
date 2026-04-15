@@ -233,6 +233,17 @@ You are now ready to assemble the camera mount in its entirety by fastening the 
 | 26   | 1        | top_top_3           |
 | 27   | 1        | colomn              |
 
+## top
+This section will require a lot of gluing and clamping, be aware.
+Start with all the top_support parts and glue them in that manner.
+
+<img width="712" height="406" alt="image" src="https://github.com/user-attachments/assets/325a1d4b-b63b-4f58-ac5b-6a1204c289a9" />
+
+Wait until those parts properly solid and then glue the top_1 and 2 parts on above by applying glue on the outside of the top_supports to avoid making a mess on the acrylic resting spot.
+
+<img width="1242" height="595" alt="image" src="https://github.com/user-attachments/assets/c9c77cd8-1aeb-4f23-9a71-97d1d05afa71" />
+
+
 # Global assembly
 ## Global BOM
 | Item | Quantity | Name                  |
