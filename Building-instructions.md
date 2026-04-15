@@ -243,6 +243,16 @@ Wait until those parts properly solid and then glue the top_1 and 2 parts on abo
 
 <img width="1242" height="595" alt="image" src="https://github.com/user-attachments/assets/c9c77cd8-1aeb-4f23-9a71-97d1d05afa71" />
 
+## Casing
+
+Prepare these parts by placing M3 inserts in the appropriate holes:
+* slide
+* rocker_support
+* floor_magnet_holder
+* door_magnet_holder
+* colomn
+
+
 
 # Global assembly
 ## Global BOM
