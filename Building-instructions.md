@@ -282,11 +282,6 @@ Fasten the walls to the floor and bolt the slide walls corners using 10 mm socke
 <img width="1042" height="497" alt="image" src="https://github.com/user-attachments/assets/dfc1aa8f-3345-4ec3-b2d9-0c387d59dfa9" />
 
 # Global assembly
-Screw the core_xy assembly in the bottom of the casing assembly by the 10 last holes in the floor using 10 mm socket-head M3 screws
-
-<img width="1000" height="750" alt="global" src="https://github.com/user-attachments/assets/88403ce8-bbb2-4c5d-8902-fda95f085582" />
-
-
 ## Global BOM
 | Item | Quantity | Name                  |
 |------|----------|-----------------------|
@@ -299,5 +294,34 @@ Screw the core_xy assembly in the bottom of the casing assembly by the 10 last h
 | 7    | 1        | button_washer         |
 | 8    | 1        | button_nut            |
 
+Screw the core_xy assembly in the bottom of the casing assembly by the 10 last holes in the floor using 10 mm socket-head M3 screws
+
+<img width="1182" height="691" alt="image" src="https://github.com/user-attachments/assets/8fa0965c-ccb9-4d51-85d9-3a279c3af9e1" />
+
+Tension the belts to eliminate any loose or skipping pissibility while not adding too much friction.
+
+Install the electronic box assembly and the 2 limit switches. The x limit is static whether as the y one moves. They are fastened using M2 socket-head screws and nuts.
+
+Power on the servo motor and make sure that it is in the retracted position.
+Install the pre_pinion, rack, magnet_hold, 2 3xØ12mm mgnets and pinion using a 4 mm socket-head M3 screw and 2 8 mm socket-head M2 screws.
+Put a bit of felt on the top of the magnet to have smooth movement.
+
+<img width="476" height="347" alt="image" src="https://github.com/user-attachments/assets/5be59c4a-d580-49c0-afe6-6626231dae2c" />
+
+Install the rocker and slide. The rocker support must be precisely shimmed to be at the same height as the acrylic.
+
+<img width="758" height="439" alt="image" src="https://github.com/user-attachments/assets/cffa81cf-7f32-454c-a958-57a57065562a" />
+
+You can now place the top. The top is fastened using 8 10 mm socket-head M3 screws and nuts in the wall_mounts. and screw in the play button.
+
+<img width="802" height="488" alt="image" src="https://github.com/user-attachments/assets/c5376cbd-967a-48b5-91ea-a333d8dd54a2" />
+
+Put the door, acrylic playing region and top_top parts to finish the assembly!
+
+<img width="1163" height="614" alt="image" src="https://github.com/user-attachments/assets/d865be9a-bd37-4fbf-8176-662c2136c812" />
+
 # Chess pieces assembly
-## Chess pieces bom
+Each chess piece is made to have a flat-head M4 of maximum 20 mm long and a piece of felt at the bottom. For more stable parts, you can add an M4 insert, but it works well without.
+
+<img width="637" height="412" alt="image" src="https://github.com/user-attachments/assets/97f05977-23a1-47da-a964-f60bb78a7afc" />
+
