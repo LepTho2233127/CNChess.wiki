@@ -1,5 +1,4 @@
-# Documentation of the code used for the project
-## Camera
+# Camera
 For this project, a camera is used to automatically detect the move made by the player. The camera can be any standard web-cam. The one we used is a Logitech C270 HD Webcam. It is plugged directly into the laptop running the python code.
 ### Calibration of the camera
 In order for the camera algorithm to know where each square is on the board, we need to manually perform a four point calibration. 
@@ -17,24 +16,6 @@ _It is important that the camera is firmly secured and won't move after the cali
 <img width="344" height="344" alt="image" src="https://github.com/user-attachments/assets/7e6cfb32-37f6-4b01-8edb-4a98cbe5cd97" />
 
 
-# Introduction
-
-
-# System Overview
-## Python
-## Embeded
-
-
-# Library selection
-
-
-# Challenges and solutions
-
-
-# Manufacturing and assembly
-
-
-# Future improvements
 
 
 
