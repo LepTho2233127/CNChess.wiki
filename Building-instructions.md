@@ -153,7 +153,7 @@ Place the top belt following the path in the next picture and clip the ends usin
 
 <img width="708" height="775" alt="top_belt" src="https://github.com/user-attachments/assets/3c113976-196a-46bd-a32f-f41793f57314" />
 
-<img width="4032" height="3024" alt="belt_3" src="https://github.com/user-attachments/assets/d42bb0b1-5c69-4bd8-b103-311c1916dc50" />
+<img width="1000" height="750" alt="belt_3" src="https://github.com/user-attachments/assets/d42bb0b1-5c69-4bd8-b103-311c1916dc50" />
 
 You can also place an M3 nut at each belt end and screw in a socket-head M3 from the side to ajust tension. Leave it pretty loose for now to ease the installation in the casing. Those screws must be as short as possible to avoid the idler pulleys so their size depends on the belt length.
 
@@ -163,7 +163,7 @@ Repeat the past steps for the bottom belt following this belt path.
 
 Prepare 2 cable chains of each 44 and 40 links and place them according to this picture.
 
-<img width="4032" height="3024" alt="global" src="https://github.com/user-attachments/assets/a6bea980-9f98-4353-87c7-e2b98cd67d94" />
+<img width="1000" height="750" alt="global" src="https://github.com/user-attachments/assets/a6bea980-9f98-4353-87c7-e2b98cd67d94" />
 
 # Camera mount assembly
 ## Camera mount BOM
@@ -284,7 +284,7 @@ Fasten the walls to the floor and bolt the slide walls corners using 10 mm socke
 # Global assembly
 Screw the core_xy assembly in the bottom of the casing assembly by the 10 last holes in the floor using 10 mm socket-head M3 screws
 
-<img width="4032" height="3024" alt="global" src="https://github.com/user-attachments/assets/88403ce8-bbb2-4c5d-8902-fda95f085582" />
+<img width="1000" height="750" alt="global" src="https://github.com/user-attachments/assets/88403ce8-bbb2-4c5d-8902-fda95f085582" />
 
 
 ## Global BOM
