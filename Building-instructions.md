@@ -58,6 +58,7 @@ The playing region and the side windows are made of 2mm thick acrylic sheets and
 | 28   | 4' long Ø1" stick                |              1 |
 | 29   | Cable chain links                |             84 |
 | 30   | Cable chain end links            |              4 |
+| 31   |Ø12x3mm magnets                   |             10 |
 
 Item 1 to 17 are nuts and screws for the whole assembly (SH = socket-head, FH = flat-head).
 
