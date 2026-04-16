@@ -1,4 +1,6 @@
 # Access to the CAD
+The following link gives access to the entirety of the CAD. If parts are missing, you can find them there and see their interactions.
+
 https://cad.onshape.com/documents/8f90f8f964b157ce0b954321/w/8204c32c01fbe5c639675d7a/e/3b9fba05e98d8f4e88c22554?renderMode=0&uiState=69e106f54d370aea9694ff9a
 # Manufacturing notes
 ## 3D printing
