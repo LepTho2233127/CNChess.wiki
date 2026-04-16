@@ -138,7 +138,7 @@ The first problem came when ordering the components. We needed to buy the 1000uF
 
 We also didn't order the right barrel jack. We did not know that there was different sizes of barrel jack so we ordered without thinking about it. When it arrived, we realized that it wasn't the right size so there was no voltage.
 
-## Wrong resistors footprint
+## Wrong resistor footprints
 While assembling the PCB, we realized that we did not use the right footprint for the resistors... The holes were too close to one another and we had to place the resistance almost vertically.
 
 ## Short circuited a fan
