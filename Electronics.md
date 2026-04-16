@@ -104,7 +104,7 @@ Since we want to be able to connect and disconnect the motors, LEDs and limit sw
 
 ## CAD
 
-<img width="807" height="617" alt="image" src="https://github.com/user-attachments/assets/8e3df4be-5f4b-4312-82c7-d1a43a4f3687" />
+<img width="605" height="463" alt="image" src="https://github.com/user-attachments/assets/8e3df4be-5f4b-4312-82c7-d1a43a4f3687" />
 
 ## Front layer:
 
