@@ -1,3 +1,5 @@
+# Access to the CAD
+https://cad.onshape.com/documents/8f90f8f964b157ce0b954321/w/8204c32c01fbe5c639675d7a/e/3b9fba05e98d8f4e88c22554?renderMode=0&uiState=69e106f54d370aea9694ff9a
 # Manufacturing notes
 ## 3D printing
 All 3D printed parts are FDM printed using a standard 0.4mm nozzle, 0.2mm layer height, 3 walls and 15% gyroid infill. We suggest using supports only on critical regions for better printing quality. The following parts must be printed in a specific orientation due to their compliant nature:
