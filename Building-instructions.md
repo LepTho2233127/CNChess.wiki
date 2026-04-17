@@ -363,5 +363,9 @@ Put the door, acrylic playing region and top_top parts to finish the assembly!
 # Chess pieces assembly
 Each chess piece is made to have a flat-head M4 of maximum 20 mm long and a piece of felt at the bottom. For more stable parts, you can add an M4 insert, but it works well without.
 
+The original files for the chess pieces are from this website:
+
+https://grabcad.com/library/3d-print-chess-set-1
+
 <img width="637" height="412" alt="image" src="https://github.com/user-attachments/assets/97f05977-23a1-47da-a964-f60bb78a7afc" />
 
