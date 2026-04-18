@@ -56,7 +56,7 @@ An open-source automated chess system that combines robotics, computer vision, a
 - Assorted electronics (see [Electronics](Electronics))
 
 ### Software
-- **Docker
+- **Docker**
 - **PlatformIO** for firmware
 
 ---
