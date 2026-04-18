@@ -19,9 +19,7 @@ An open-source automated chess system that combines robotics, computer vision, a
 - [Quick Start](#quick-start)
 - [Documentation](#documentation)
 - [Hardware](#hardware)
-- [Software Stack](#software-stack)
-- [Contributing](#contributing)
-- [License](#license)
+
 
 ---
 
