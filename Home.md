@@ -56,9 +56,8 @@ An open-source automated chess system that combines robotics, computer vision, a
 - Assorted electronics (see [Electronics](Electronics))
 
 ### Software
-- **Python 3.8+** (with PyQt6, OpenCV, python-chess)
+- **Docker
 - **PlatformIO** for firmware
-- **Stockfish 4.0.5** (bundled)
 
 ---
 
